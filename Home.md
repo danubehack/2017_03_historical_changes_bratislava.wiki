@@ -1,4 +1,4 @@
-Welcome to the 2017_03_historical_changes_bratislava wiki!
+Welcome to the Historical changes of Bratislava based on maps project wiki!
 
 **Team:**
 Boris Kružliak, Martin Zeman, Ondrej Kozlovsky
