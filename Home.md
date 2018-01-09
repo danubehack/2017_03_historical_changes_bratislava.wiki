@@ -4,7 +4,7 @@ Welcome to the Historical changes of Bratislava based on maps project wiki!
 Boris Kružliak, Martin Zeman, Ondrej Kozlovsky
 
 **Description:**
-TBD
+Project provides map apps on top of vectorised historical raster maps (geoportal.gov.sk), providing the visualisation of land cover in five time periods within the Bratislava as well as visualisation of the buildings coverage in three time periods across the Bratislava city centre.
 
 **Used data resources:**
 * Vectorised layers of historical maps
