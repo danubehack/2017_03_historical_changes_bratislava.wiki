@@ -11,7 +11,9 @@ TBD
 * Open street map
 
 **Used technologies:**
-* QGIS, PostgreSQL, Tabula, GeoServer, Excell, Notepad 
+* Postgre, 
+* Geoserver
+* Leaflet
 
 **Additional info: **
 * [Presentation](http://danubehack_2017.ozpronatur.sk/outcomes/projects/02_open_soil_map.pdf)
