@@ -15,7 +15,7 @@ TBD
 * Geoserver
 * Leaflet
 
-**Additional info: **
+**Additional info:**
 * [Presentation](http://danubehack_2017.ozpronatur.sk/outcomes/projects/03_Bratislava_historical_changes.pdf)
 * [Web App "Land cover changes visualisation in time across the Bratislava"](http://landuse.optivia.sk)
 * [Web App "Building coverage in time within the Bratislava city centre"](http://budovy.optivia.sk)
